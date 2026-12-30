@@ -3,252 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Request a fee-based advisory consultation for credit risk, lending operations, collateral quality or housing and development finance." />
     <title>Contact | ClearMark Credit Advisors</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-
   <body>
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html">ClearMark Credit Advisors</a>
-
-        <nav>
+        <nav aria-label="Main navigation">
           <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="approach.html">Approach</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-            <li>
-              <a href="#deal-intake" class="btn btn-outline">Submit a Deal</a>
-            </li>
+            <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            <li><a href="contact.html#deal-intake" class="btn btn-outline">Request Consultation</a></li>
           </ul>
         </nav>
       </div>
     </header>
-
     <main>
+
       <section class="section container prose">
-        <h1>Contact ClearMark</h1>
-
-        <p class="lead">
-          Have a real estate financing scenario that needs lender alignment?
-          Send the basic details below and ClearMark will review the request
-          and identify the likely financing path, lender fit, and next steps.
-        </p>
-
-        <p>
-          For direct inquiries, email:
-          <a href="mailto:maryann@clearmarkcreditadvisors.com">
-            maryann@clearmarkcreditadvisors.com
-          </a>
-        </p>
-
-        <div class="hero-cta">
-          <a
-            href="https://calendly.com/maryann-clearmarkcreditadvisors/30min"
-            class="btn"
-            target="_blank"
-            rel="noopener"
-          >
-            Schedule a Financing Call
-          </a>
-
-          <a href="#deal-intake" class="btn btn-outline">
-            Submit a Deal Scenario
-          </a>
-        </div>
+        <p class="eyebrow">Start a conversation</p>
+        <h1>Request a consultation</h1>
+        <p class="lead">Tell us about your organization's credit, operations or housing finance objective. We will discuss the work needed and a proposed scope before any paid engagement.</p>
+        <p>Direct inquiries: <a href="mailto:maryann@clearmarkcreditadvisors.com">maryann@clearmarkcreditadvisors.com</a></p>
+        <div class="hero-cta"><a href="#deal-intake" class="btn">Submit an Advisory Inquiry</a><a href="mailto:maryann@clearmarkcreditadvisors.com" class="btn btn-outline">Email ClearMark</a></div>
       </section>
-
       <section id="deal-intake" class="section container">
-        <h2>Submit a Deal Scenario</h2>
-
-        <p class="lead section-subtitle">
-          Share the basic deal details. You do not need a perfect package to start.
-        </p>
-
-        <form
-          class="card form-card"
-          action="https://formspree.io/f/meajbanw"
-          method="POST"
-        >
-          <input
-            type="hidden"
-            name="_subject"
-            value="New ClearMark Deal Scenario Submission"
-          />
-
-          <input
-            type="text"
-            name="_gotcha"
-            style="display: none"
-            tabindex="-1"
-            autocomplete="off"
-          />
-
+        <h2>Advisory Inquiry</h2>
+        <p class="lead section-subtitle">Share only non-confidential details. This is a consultation inquiry, not a loan application.</p>
+        <form class="card form-card" action="https://formspree.io/f/meajbanw" method="POST">
+          <input type="hidden" name="_subject" value="New ClearMark Advisory Inquiry" />
+          <input type="text" name="_gotcha" style="display: none" tabindex="-1" autocomplete="off" />
           <div class="form-grid">
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input
-                id="name"
-                name="Name"
-                type="text"
-                required
-                autocomplete="name"
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input
-                id="email"
-                name="Email"
-                type="email"
-                required
-                autocomplete="email"
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="phone">Phone</label>
-              <input
-                id="phone"
-                name="Phone"
-                type="tel"
-                autocomplete="tel"
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="sponsor">Borrower / Sponsor Name</label>
-              <input
-                id="sponsor"
-                name="Borrower or Sponsor Name"
-                type="text"
-              />
-            </div>
-
-            <div class="form-group full-width">
-              <label for="location">Property Address or City / State</label>
-              <input
-                id="location"
-                name="Property Address or City State"
-                type="text"
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="property-type">Property Type</label>
-              <select id="property-type" name="Property Type">
-                <option value="">Select one</option>
-                <option>Single-family rental</option>
-                <option>2-4 unit residential investment</option>
-                <option>Multifamily</option>
-                <option>Mixed-use</option>
-                <option>Retail</option>
-                <option>Office</option>
-                <option>Industrial</option>
-                <option>Hospitality</option>
-                <option>Land</option>
-                <option>Other commercial real estate</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="loan-purpose">Loan Purpose</label>
-              <select id="loan-purpose" name="Loan Purpose">
-                <option value="">Select one</option>
-                <option>Purchase</option>
-                <option>Refinance</option>
-                <option>Cash-out refinance</option>
-                <option>DSCR rental loan</option>
-                <option>Bridge loan</option>
-                <option>Construction</option>
-                <option>Rehab / renovation</option>
-                <option>Fix and flip</option>
-                <option>Commercial property loan</option>
-                <option>SBA / owner-user financing</option>
-                <option>Other</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="loan-amount">Requested Loan Amount</label>
-              <input
-                id="loan-amount"
-                name="Requested Loan Amount"
-                type="text"
-                placeholder="$"
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="value">Estimated Value or Purchase Price</label>
-              <input
-                id="value"
-                name="Estimated Value or Purchase Price"
-                type="text"
-                placeholder="$"
-              />
-            </div>
-
-            <div class="form-group full-width">
-              <label for="timeline">Timeline to Close</label>
-              <input
-                id="timeline"
-                name="Timeline to Close"
-                type="text"
-                placeholder="Example: 30 days, ASAP, refinance timing flexible"
-              />
-            </div>
-
-            <div class="form-group full-width">
-              <label for="summary">Brief Deal Summary</label>
-              <textarea
-                id="summary"
-                name="Brief Deal Summary"
-                rows="7"
-                placeholder="Tell us the property type, loan request, use of funds, sponsor background, income/rent details, and any timing issues."
-              ></textarea>
-            </div>
-
-            <div class="form-group full-width">
-              <p class="muted">
-                Please do not submit Social Security numbers, bank account
-                numbers, tax returns, photo IDs, credit reports, or other
-                sensitive personal documents through this form. ClearMark will
-                request documents through a secure channel if needed.
-              </p>
-            </div>
-
-            <div class="form-group full-width form-submit">
-              <button type="submit" class="btn">
-                Submit Deal Scenario Securely
-              </button>
-            </div>
+            <div class="form-group"><label for="name">Your name</label><input id="name" name="Name" type="text" required autocomplete="name" /></div>
+            <div class="form-group"><label for="email">Work email</label><input id="email" name="Email" type="email" required autocomplete="email" /></div>
+            <div class="form-group"><label for="organization">Organization</label><input id="organization" name="Organization" type="text" required autocomplete="organization" /></div>
+            <div class="form-group"><label for="phone">Phone (optional)</label><input id="phone" name="Phone" type="tel" autocomplete="tel" /></div>
+            <div class="form-group"><label for="type">Organization type</label><select id="type" name="Organization Type" required><option value="">Select one</option><option>Lender or bank</option><option>Private debt fund</option><option>CDFI</option><option>Developer</option><option>Housing organization or professional</option><option>Other</option></select></div>
+            <div class="form-group"><label for="service">Area of interest</label><select id="service" name="Area of Interest" required><option value="">Select one</option><option>Credit and underwriting review</option><option>Collateral quality and exception analysis</option><option>Lending operations and data readiness</option><option>Development feasibility and capital readiness</option><option>Housing finance strategy</option><option>Other advisory support</option></select></div>
+            <div class="form-group full-width"><label for="timeline">Desired timeline (optional)</label><input id="timeline" name="Desired Timeline" type="text" placeholder="Example: Q1 planning, within 30 days, flexible" /></div>
+            <div class="form-group full-width"><label for="summary">What would you like to evaluate or improve?</label><textarea id="summary" name="Advisory Objective" rows="5" required placeholder="Briefly describe the business objective, general challenge and intended output."></textarea></div>
+            <div class="form-group full-width"><p class="muted">Please do not submit borrower names or files, account numbers, Social Security numbers, financial statements, tax returns, credit reports, confidential portfolio data or other sensitive materials here. If needed, a secure exchange method will be arranged separately.</p></div>
+            <div class="form-group full-width form-submit"><button type="submit" class="btn">Send Advisory Inquiry</button></div>
           </div>
         </form>
       </section>
-    </main>
+      <section class="section container prose"><h2>Seeking a DSCR or investment property loan instead?</h2><p>For mortgage financing inquiries, visit the separate <a href="https://loansbymaryann.com/">Loans by Maryann</a> website. This inquiry form is for ClearMark consulting services only.</p><p><a href="https://loansbymaryann.com/" class="btn btn-outline">Visit Loans by Maryann</a></p></section>
 
+    </main>
     <footer class="site-footer">
       <div class="container footer-grid">
-        <p>
-          ClearMark Credit Advisors supports business-purpose real estate
-          financing. Financing is subject to underwriting, lender approval,
-          capital partner approval, and applicable state licensing and
-          regulatory requirements. ClearMark does not guarantee loan approval,
-          terms, or funding.
-        </p>
-
-        <p>ClearMark Credit Advisors</p>
-
-        <p>
-          Contact:
-          <a href="mailto:maryann@clearmarkcreditadvisors.com">
-            maryann@clearmarkcreditadvisors.com
-          </a>
-        </p>
-
+        <p>ClearMark Credit Advisors provides fee-based business consulting and analytical support. We do not make lending decisions, guarantee funding or provide legal or regulatory opinions. Engagements are scoped and agreed in writing.</p>
+        <p>Looking for investment-property mortgage financing? Visit <a href="https://loansbymaryann.com/">Loans by Maryann</a>. Financing inquiries are separate from ClearMark consulting engagements.</p>
+        <p>Contact: <a href="mailto:maryann@clearmarkcreditadvisors.com">maryann@clearmarkcreditadvisors.com</a></p>
         <p>© 2026 ClearMark Credit Advisors</p>
       </div>
     </footer>
